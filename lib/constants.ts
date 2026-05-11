@@ -75,24 +75,27 @@ export const PROCESS_STEPS = [
 export const PORTFOLIO = [
   {
     id: 1,
-    client: "Toko Hijab Kekinian",
-    industry: "Fashion UMKM",
+    client: "TrueCam CCTV",
+    industry: "Jasa dan Layanan",
     metric: "Konversi Iklan Naik 300%",
-    image: "https://picsum.photos/seed/hijab/800/600",
+    image: "https://ik.imagekit.io/wubvxpnei/truecam-cctv.png",
+    link: "https://TrueCam.ruangmaju.net",
   },
   {
     id: 2,
-    client: "Klinik Gigi Aesthetic",
+    client: "Lumiere Klinik Kecantikan",
     industry: "Jasa & Layanan",
     metric: "PageSpeed 99 | Rank 1 SEO",
-    image: "https://picsum.photos/seed/clinic/800/600",
+    image: "https://ik.imagekit.io/wubvxpnei/klinik.png",
+    link: "https://lumiere.ruangmaju.net",
   },
   {
     id: 3,
-    client: "Raja Sambal Nusantara",
+    client: "Le Délicieux Bakery",
     industry: "Kuliner / F&B",
     metric: "Orderan WA Meledak",
-    image: "https://picsum.photos/seed/food/800/600",
+    image: "https://ik.imagekit.io/wubvxpnei/ledelicieux-update.png",
+    link: "https://ledelicieux.ruangmaju.net",
   },
 ];
 

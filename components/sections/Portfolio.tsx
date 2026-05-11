@@ -41,7 +41,12 @@ export function Portfolio() {
                 <p className="font-mono text-sm text-neo-blue mb-6">
                   &gt; {item.metric}
                 </p>
-                <a href="#kontak" className="inline-flex font-bold uppercase text-sm tracking-widest items-center gap-2 hover:text-neo-yellow transition-colors">
+                <a 
+                  href={item.link} 
+                  target="_blank" 
+                  rel="noopener noreferrer" 
+                  className="inline-flex font-bold uppercase text-sm tracking-widest items-center gap-2 hover:text-neo-yellow transition-colors"
+                >
                   Lihat Detail <span className="text-lg leading-none">&rarr;</span>
                 </a>
               </div>
