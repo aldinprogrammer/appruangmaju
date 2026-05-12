@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
   twitter: { card: "summary_large_image" },
   robots: { index: true, follow: true },
-  alternates: { canonical: "https://webcraft.id" },
+  alternates: { canonical: "https://ruangmaju.net" },
 };
 
 export default function RootLayout({
