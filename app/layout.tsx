@@ -15,11 +15,11 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "Jasa Pembuatan Website UMKM Murah & Gratis Hosting | WebCraft",
+  title: "Jasa Pembuatan Website UMKM Murah & Gratis Hosting | RuangMaju",
   description: "Bikin website UMKM anti ribet, gratis hosting, aman & super cepat (PageSpeed 90+). Optimasi SEO & siap untuk meledakkan konversi iklan + pesanan WhatsApp.",
   keywords: ["jasa pembuatan website murah", "jasa web umkm", "bikin web gratis hosting", "website seo kenceng", "landing page konversi iklan", "web toko whatsapp"],
   openGraph: {
-    title: "Jasa Pembuatan Website UMKM Murah, Cepat, Aman | WebCraft",
+    title: "Jasa Pembuatan Website UMKM Murah, Cepat, Aman | RuangMaju",
     description: "Spesialis jasa web UMKM anti-ribet! Gratis hosting, super cepat, SEO optimized, dan terintegrasi otomatis untuk direct order ke WhatsApp bisnis Anda.",
     images: ["/og-image.png"],
     type: "website",
