@@ -124,11 +124,11 @@ export const PRICING = [
   {
     id: "starter",
     title: "Landing Page Ads",
-    price: "Rp 150.000",
+    price: "Rp 350.000",
     description: "Sangat cocok untuk produk tunggal / tes pasar dengan iklan FB/IG/TikTok.",
     popular: false,
     features: [
-      "Gratis Hosting & Domain (my.id) 1 Tahun",
+      "Gratis Hosting & Domain (.com)",
       "Format 1 Halaman Panjang",
       "Layout & Copywriting Konversi",
       "Kecepatan Tinggi (PageSpeed 90+)",
@@ -139,11 +139,11 @@ export const PRICING = [
   {
     id: "professional",
     title: "Website UMKM Pro",
-    price: "Rp 350.000",
+    price: "Rp 650.000",
     description: "Solusi terima beres untuk UMKM yang butuh web lengkap & kredibel.",
     popular: true,
     features: [
-      "Gratis Hosting & Domain (.com) 1 Tahun",
+      "Gratis Hosting & Domain (.com)",
       "Maksimal 5 Halaman Dinamis",
       "Optimasi SEO Google",
       "Katalog Produk Auto-WA",
@@ -154,7 +154,7 @@ export const PRICING = [
   {
     id: "enterprise",
     title: "Custom / Corporate",
-    price: "Mulai Rp 3 Juta",
+    price: "Mulai Rp 2 Juta",
     description: "Untuk perusahaan mapan / toko online bersistem payment otomatis.",
     popular: false,
     features: [

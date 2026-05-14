@@ -45,7 +45,7 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="id" className={`${inter.variable} ${spaceGrotesk.variable} scroll-smooth`}>
+    <html lang="id" suppressHydrationWarning className={`${inter.variable} ${spaceGrotesk.variable} scroll-smooth`}>
       <head>
         <script
           type="application/ld+json"
